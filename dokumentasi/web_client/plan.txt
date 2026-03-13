@@ -1,0 +1,4 @@
+di web client setelah user login pilih client dulu
+setelah pilih client bisa
+crud perusahaan dan anaknya, serta penanggung jawabnya
+crud unit bisnis serta penanggung jawabnya
